@@ -3,8 +3,8 @@
     * [Installing Godot](https://github.com/LupineReX/TVR/wiki/installing-Godot)
 
   * [Scripts](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Player.gd](https://github.com/LupineReX/TVR/wiki/player.gd)
+    * [Global.gd](https://github.com/LupineReX/TVR/wiki/global.gd)
     * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Future Plans](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 
