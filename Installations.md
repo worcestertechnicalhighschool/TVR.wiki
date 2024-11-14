@@ -1,0 +1,1 @@
+Guides to install godot and get assets.
