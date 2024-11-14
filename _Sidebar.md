@@ -1,5 +1,5 @@
   * [Introductions](https://github.com/LupineReX/TVR/wiki/Intro-to-TVR)
-  * [Installations](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [Installations](https://github.com/LupineReX/TVR/wiki/Installations)
     * [Installing Godot](https://github.com/LupineReX/TVR/wiki/installing-Godot)
 
   * [Scripts](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
