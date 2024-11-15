@@ -1,7 +1,7 @@
   * [Introductions](https://github.com/LupineReX/TVR/wiki/Intro-to-TVR)
   * [Installations](https://github.com/LupineReX/TVR/wiki/Installations)
     * [Installing Godot](https://github.com/LupineReX/TVR/wiki/installing-Godot)
-
+---
   * [Scripts](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [Player.gd](https://github.com/LupineReX/TVR/wiki/player.gd)
     * [Global.gd](https://github.com/LupineReX/TVR/wiki/global.gd)
