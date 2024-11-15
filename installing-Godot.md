@@ -13,5 +13,5 @@
 
 5.the file will be extracted and check your downloads it should be there
 ![Screenshot 2024-11-13 at 11 45 18 AM](https://github.com/user-attachments/assets/d622ee83-6617-4f53-bc29-4ff9cbe0da00)
-
+---
 6. double click on it and your in!.
