@@ -1,1 +1,1 @@
-Welcome to the combatgame wiki!
+Welcome to the TVR wiki!
